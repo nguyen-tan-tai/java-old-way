@@ -1,3 +1,22 @@
+# IDE Files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Build Directories
+target/
+build/
+out/
+dist/
+
 # Compiled class file
 *.class
 
@@ -22,3 +41,26 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Gradle
+.gradle/
+gradle/
+
+# Maven
+.m2/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.swp
+*.swo
+*~
+.temp/
+tmp/
+
+# IDE-specific
+nbproject/
+.netbeans_automatic_build
+.netbeans_cluster/
